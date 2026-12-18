@@ -1,0 +1,12 @@
+raw/
+*.pw
+*.env
+*.key
+*.pem
+cf_tok
+cf_zid
+cf_dns.json
+*.tgz
+*.sqlite*
+__pycache__/
+*.pyc
